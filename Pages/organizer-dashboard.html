@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TICKORA — Organizer Dashboard</title>
+    <link rel="stylesheet" href="organizer-dashboard.css" />
+  </head>
+  <body>
+    <!-- Organizer Dashboard Page -->
+    <main class="dashboard-page organizer-dashboard">
+      <!-- Organizer Sidebar -->
+      <aside class="sidebar">
+        <a class="brand" href="authentication.html"><i class="brand-mark"></i><span>TICKORA</span></a>
+        <p class="sidebar-label">Organizer</p>
+        <nav class="side-nav" aria-label="Organizer navigation">
+          <a class="active" href="organizer-dashboard.html"><span class="nav-icon">⌂</span><span>Overview</span></a>
+          <a href="#events"><span class="nav-icon">◈</span><span>My events</span></a>
+          <a href="#create"><span class="nav-icon">＋</span><span>Create event</span></a>
+          <a href="#bookings"><span class="nav-icon">▣</span><span>Bookings</span></a>
+          <a href="#analytics"><span class="nav-icon">⌁</span><span>Analytics</span></a>
+          <a href="#settings"><span class="nav-icon">⚙</span><span>Settings</span></a>
+          <a href="authentication.html"><span class="nav-icon">↪</span><span>Logout</span></a>
+        </nav>
+      </aside>
+
+      <!-- Organizer Content -->
+      <section class="page-content">
+        <!-- Dashboard Header -->
+        <header class="topbar">
+          <div><p class="eyebrow">Organizer space</p><h1 class="title">Organizer Dashboard</h1><p class="subtitle">Track your event performance.</p></div>
+          <div class="topbar-actions"><a class="btn btn-small" href="#create">+ Create event</a><span class="avatar">MO</span></div>
+        </header>
+
+        <!-- Organizer Stats -->
+        <section class="stats-grid" aria-label="Organizer statistics">
+          <article class="stat-card"><span class="stat-label">Total events</span><strong class="stat-value">8</strong></article>
+          <article class="stat-card"><span class="stat-label">Tickets sold</span><strong class="stat-value">8.5K</strong></article>
+          <article class="stat-card"><span class="stat-label">Total revenue</span><strong class="stat-value">₦3.2M</strong></article>
+          <article class="stat-card"><span class="stat-label">Conversion</span><strong class="stat-value">68%</strong></article>
+        </section>
+
+        <!-- Sales Chart and Recent Bookings -->
+        <div class="organizer-grid">
+          <section class="card chart-card" id="analytics">
+            <div class="list-card-header"><div><h2 class="section-title">Sales overview</h2><p class="subtitle">Tickets sold over the last 7 days.</p></div><button class="btn btn-secondary btn-small">This month⌄</button></div>
+            <div class="chart" aria-label="Sales chart"><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i></div>
+            <div class="chart-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+          </section>
+
+          <div class="organizer-side">
+            <section class="metric-highlight"><span class="stat-label">This month revenue</span><strong>₦432K</strong><span class="badge badge-success">+18.4% vs last month</span></section>
+            <section class="card list-card" id="bookings">
+              <div class="list-card-header"><h2 class="section-title">Recent bookings</h2><span class="muted" style="font-size:10px">See all</span></div>
+              <div class="booking-list">
+                <div class="booking-row"><div class="ticket-avatar">AB</div><div class="row-copy"><strong>Aisha Bello</strong><span>2 tickets · 2h ago</span></div><strong style="font-size:10px">₦60K</strong></div>
+                <div class="booking-row"><div class="ticket-avatar">DA</div><div class="row-copy"><strong>David Okafor</strong><span>1 ticket · 3h ago</span></div><strong style="font-size:10px">₦30K</strong></div>
+                <div class="booking-row"><div class="ticket-avatar">PJ</div><div class="row-copy"><strong>Peace James</strong><span>3 tickets · 4h ago</span></div><strong style="font-size:10px">₦90K</strong></div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

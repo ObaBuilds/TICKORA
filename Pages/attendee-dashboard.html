@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TICKORA — Attendee Dashboard</title>
+    <link rel="stylesheet" href="attendee-dashboard.css" />
+  </head>
+  <body>
+    <!-- Attendee Dashboard Page -->
+    <main class="dashboard-page attendee-dashboard">
+      <!-- Attendee Sidebar -->
+      <aside class="sidebar">
+        <a class="brand" href="authentication.html"><i class="brand-mark"></i><span>TICKORA</span></a>
+        <p class="sidebar-label">Attendee</p>
+        <nav class="side-nav" aria-label="Attendee navigation">
+          <a class="active" href="attendee-dashboard.html"><span class="nav-icon">⌂</span><span>Dashboard</span></a>
+          <a href="#tickets"><span class="nav-icon">▣</span><span>My tickets</span></a>
+          <a href="#bookings"><span class="nav-icon">□</span><span>Bookings</span></a>
+          <a href="#refunds"><span class="nav-icon">↩</span><span>Refunds</span></a>
+          <a href="#wishlist"><span class="nav-icon">♡</span><span>Wishlist</span></a>
+          <a href="#settings"><span class="nav-icon">⚙</span><span>Settings</span></a>
+          <a href="authentication.html"><span class="nav-icon">↪</span><span>Logout</span></a>
+        </nav>
+      </aside>
+
+      <!-- Attendee Content -->
+      <section class="page-content">
+        <!-- Dashboard Header -->
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Attendee space</p>
+            <h1 class="title">My Dashboard</h1>
+            <p class="subtitle">Welcome back, Monisola 👋</p>
+          </div>
+          <div class="topbar-actions"><button class="icon-button" aria-label="Notifications">♧</button><span class="avatar">MO</span></div>
+        </header>
+
+        <!-- Attendee Stats -->
+        <section class="stats-grid" aria-label="Attendee statistics">
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Upcoming events</span><span class="stat-icon">✦</span></div><strong class="stat-value">2</strong></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Total bookings</span><span class="stat-icon">▣</span></div><strong class="stat-value">5</strong></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Pending refunds</span><span class="stat-icon">◌</span></div><strong class="stat-value">1</strong></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">In wishlist</span><span class="stat-icon">♥</span></div><strong class="stat-value">1</strong></article>
+        </section>
+
+        <!-- Upcoming Event and Recent Bookings -->
+        <div class="dashboard-two-col">
+          <article class="card upcoming-card">
+            <div class="upcoming-cover" role="img" aria-label="Purple concert lights"></div>
+            <div class="upcoming-info">
+              <span class="badge badge-success">Confirmed</span>
+              <h2>Summer Music Festival</h2>
+              <p class="muted">Dec 20, 2026 · Lagos</p>
+              <a class="btn btn-small" href="#ticket" style="margin-top:20px">View ticket →</a>
+            </div>
+          </article>
+
+          <section class="card list-card" id="bookings">
+            <div class="list-card-header"><h2 class="section-title">Recent bookings</h2><span class="muted" style="font-size:10px">See all</span></div>
+            <div class="ticket-list">
+              <div class="ticket-row"><div class="ticket-avatar">SM</div><div class="row-copy"><strong>Summer Music Festival</strong><span>2 tickets · 2h ago</span></div><span class="badge badge-success">Paid</span></div>
+              <div class="ticket-row"><div class="ticket-avatar">TC</div><div class="row-copy"><strong>Tech Conference</strong><span>1 ticket · 3d ago</span></div><span class="badge">Used</span></div>
+              <div class="ticket-row"><div class="ticket-avatar">FC</div><div class="row-copy"><strong>Food Carnival</strong><span>3 tickets · 5d ago</span></div><span class="badge">Paid</span></div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

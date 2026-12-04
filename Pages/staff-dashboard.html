@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TICKORA — Staff Dashboard</title>
+    <link rel="stylesheet" href="staff-dashboard.css" />
+  </head>
+  <body>
+    <!-- Staff Dashboard Page -->
+    <main class="dashboard-page staff-dashboard">
+      <!-- Staff Sidebar -->
+      <aside class="sidebar">
+        <a class="brand" href="authentication.html"><i class="brand-mark"></i><span>TICKORA</span></a>
+        <p class="sidebar-label">Staff</p>
+        <nav class="side-nav" aria-label="Staff navigation">
+          <a class="active" href="staff-dashboard.html"><span class="nav-icon">▣</span><span>Scan tickets</span></a>
+          <a href="#checkins"><span class="nav-icon">✓</span><span>Check-in log</span></a>
+          <a href="#events"><span class="nav-icon">◈</span><span>Events</span></a>
+          <a href="authentication.html"><span class="nav-icon">↪</span><span>Logout</span></a>
+        </nav>
+      </aside>
+
+      <!-- Staff Content -->
+      <section class="page-content">
+        <!-- Dashboard Header -->
+        <header class="topbar">
+          <div><p class="eyebrow">Staff space</p><h1 class="title">QR Ticket Scanner</h1><p class="subtitle">Scan an attendee QR code to verify their ticket.</p></div>
+          <div class="topbar-actions"><button class="icon-button" aria-label="Notifications">♧</button><span class="avatar">MO</span></div>
+        </header>
+
+        <!-- Scanner and Event Information -->
+        <div class="staff-grid">
+          <section class="scanner-card">
+            <div class="scanner-frame"><div class="qr-code" role="img" aria-label="QR code preview"></div></div>
+            <div class="scan-status">✓ Access Granted — attendee checked in successfully</div>
+            <p class="subtitle" style="margin-top:18px">Point the scanner at an attendee's QR code.</p>
+          </section>
+
+          <aside class="staff-side">
+            <section class="card card-pad" id="events">
+              <p class="eyebrow">Event info</p>
+              <div class="staff-event-cover" role="img" aria-label="Purple concert lights"></div>
+              <h2 class="section-title" style="margin-top:16px">Summer Music Festival</h2>
+              <p class="subtitle">Dec 20, 2026 · Lagos</p>
+              <div class="divider" style="margin:18px 0"></div>
+              <div class="price-row"><span>Checked in</span><strong>1,248</strong></div>
+              <div class="price-row" style="margin-top:12px"><span>Remaining</span><strong>752</strong></div>
+            </section>
+            <div class="alert alert-success">Scanner is connected and ready.</div>
+            <section class="card list-card" id="checkins">
+              <div class="list-card-header"><h2 class="section-title">Latest check-ins</h2><span class="muted" style="font-size:10px">Today</span></div>
+              <div class="check-list">
+                <div class="check-row"><div class="ticket-avatar">AO</div><div class="row-copy"><strong>Amaka Ojo</strong><span>Gate A · just now</span></div><span class="badge badge-success">Valid</span></div>
+                <div class="check-row"><div class="ticket-avatar">KA</div><div class="row-copy"><strong>Kelechi Ade</strong><span>Gate A · 2m ago</span></div><span class="badge badge-success">Valid</span></div>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

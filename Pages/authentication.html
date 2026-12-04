@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TICKORA Authentication</title>
+    <link rel="stylesheet" href="authentication.css" />
+  </head>
+
+  <body>
+    <!-- Authentication Page -->
+    <main class="auth-page">
+
+      <!-- Brand and Visual Panel -->
+      <section class="auth-visual">
+        <a class="brand" href="#">
+          <span class="brand-mark"></span>
+          <span>TICKORA</span>
+        </a>
+
+        <div class="visual-content">
+          <p class="eyebrow">Your next event</p>
+          <h1>Book. Attend. Enjoy.</h1>
+          <p>
+            Discover amazing events and create unforgettable memories
+            with TICKORA.
+          </p>
+        </div>
+
+        <div class="crowd-shape"></div>
+      </section>
+
+      <!-- Login Panel -->
+      <section class="auth-panel">
+        <form class="auth-form">
+
+          <!-- Form Header -->
+          <div class="form-header">
+            <p class="eyebrow">Welcome back</p>
+            <h2>Sign in to TICKORA</h2>
+            <p>Access your tickets, bookings and events.</p>
+          </div>
+
+          <!-- Login/Register Tabs -->
+          <div class="auth-tabs">
+            <a class="active" href="#login">Login</a>
+            <a href="#register">Register</a>
+          </div>
+
+          <!-- Email Field -->
+          <div class="form-group">
+            <label for="email">Email or username</label>
+            <input
+              id="email"
+              type="email"
+              placeholder="you@example.com"
+            />
+          </div>
+
+          <!-- Password Field -->
+          <div class="form-group">
+            <label for="password">Password</label>
+
+            <div class="password-field">
+              <input
+                id="password"
+                type="password"
+                placeholder="••••••••"
+              />
+              <button
+                type="button"
+                class="show-password"
+                id="togglePassword"
+                aria-label="Show password"
+                aria-pressed="false"
+              >
+                <svg class="eye-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"></path>
+                  <circle cx="12" cy="12" r="2.5"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Form Options -->
+          <div class="form-options">
+            <label>
+              <input type="checkbox" />
+              Remember me
+            </label>
+
+            <a href="#">Forgot password?</a>
+          </div>
+
+          <!-- Login Button -->
+          <button class="login-button" type="submit">
+            Login
+          </button>
+
+          <!-- Social Login Divider -->
+          <div class="divider">
+            <span>or continue with</span>
+          </div>
+
+          <!-- Social Buttons -->
+          <div class="social-buttons">
+            <button type="button">G&nbsp;&nbsp;Google</button>
+            <button type="button">●&nbsp;&nbsp;Apple</button>
+          </div>
+
+          <!-- Register Link -->
+          <p class="register-text">
+            Don't have an account?
+            <a href="#register">Create one</a>
+          </p>
+
+        </form>
+      </section>
+
+    </main>
+
+    <script>
+      const passwordInput = document.querySelector("#password");
+      const togglePassword = document.querySelector("#togglePassword");
+
+      togglePassword.addEventListener("click", () => {
+        const isHidden = passwordInput.type === "password";
+        passwordInput.type = isHidden ? "text" : "password";
+        togglePassword.classList.toggle("is-visible", isHidden);
+        togglePassword.setAttribute("aria-pressed", String(isHidden));
+        togglePassword.setAttribute(
+          "aria-label",
+          isHidden ? "Hide password" : "Show password"
+        );
+      });
+    </script>
+  </body>
+</html>
