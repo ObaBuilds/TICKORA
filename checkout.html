@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Tickora | Booking &amp; Checkout</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="shell">
+        <aside class="side"><a href="events.html" class="logo" style="margin-bottom:20px">TICKORA</a>
+            <div class="step active"><i>1</i>Tickets</div>
+            <div class="step"><i>2</i>Payment</div>
+            <div class="step"><i>3</i>Confirm</div><a href="events.html" class="muted" style="margin-top:auto">← Back to
+                events</a>
+        </aside>
+        <main class="container" style="width:100%">
+            <header style="display:flex;justify-content:space-between;align-items:center">
+                <div>
+                    <h2>Booking &amp; Checkout</h2>
+                    <p class="muted">Secure your tickets in a few quick steps</p>
+                </div><span class="avatar" data-user-initials>MO</span>
+            </header>
+            <div class="co">
+                <div class="grid">
+                    <section class="card">
+                        <h3>Order summary</h3>
+                        <div style="display:flex;gap:20px;margin-top:14px">
+                            <div class="event-mini"><b>Summer Music Festival</b><br>Dec 28, 2026 · 6pm</div>
+                            <div style="flex:1">
+                                <div class="row"><span class="muted">General admission</span><span><select id="qty"
+                                            class="input" style="width:70px;padding:4px">
+                                            <option>1</option>
+                                            <option selected>2</option>
+                                            <option>3</option>
+                                            <option>4</option>
+                                        </select></span></div>
+                                <div class="row"><span class="muted">Ticket price</span><span>₦15,000</span></div>
+                                <div class="row"><span class="muted">Service fee</span><span>₦1,500</span></div>
+                                <div class="row total"><span>Total</span><span class="tTotal"></span></div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="card">
+                        <h3>Payment method</h3>
+                        <p class="muted">Choose how you'd like to pay</p>
+                        <button class="pay sel" data-m="card"><span>Card</span><span
+                                class="radio"></span></button><button class="pay" data-m="ussd"><span>USSD</span><span
+                                class="radio"></span></button><button class="pay" data-m="bank"><span>Bank
+                                transfer</span><span class="radio"></span></button>
+                        <div id="cardField" style="margin-top:16px"><label class="muted" for="card">Card
+                                number</label><input id="card" class="input" inputmode="numeric"
+                                placeholder="0000 0000 0000 0000" style="margin-top:6px"></div>
+                        <button id="complete" class="btn btn-primary btn-block" style="margin-top:16px">Complete
+                            booking</button>
+                    </section>
+                </div>
+                <aside class="card" style="align-self:start">
+                    <h3>Your booking</h3>
+                    <p class="muted">Tickets sent to your email</p>
+                    <div style="background:var(--bg);border-radius:12px;padding:14px;margin:12px 0">
+                        <p class="muted" style="font-size:11px">Ticket holder</p><b data-user-name>Obanijesu
+                            Olowogbebe</b>
+                    </div>
+                    <div class="row"><span class="muted">Tickets <span class="tQty"></span></span><span
+                            id="tPrice"></span></div>
+                    <div class="row"><span class="muted">Service fee</span><span>₦1,500</span></div>
+                    <div class="row total"><span>Total</span><span class="tTotal"></span></div>
+                    <div class="secure"><b>✓</b>
+                        <div><b>Secure checkout</b>
+                            <p class="muted" style="font-size:11px">Your payment is encrypted</p>
+                        </div>
+                    </div>
+                    <p class="muted">Need help? <span class="accent" aria-disabled="true" title="Support contact details coming soon">Contact support →</span></p>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="user.js"></script>
+</body>
+
+</html>

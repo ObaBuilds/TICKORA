@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+:root{--primary:#7c3aed;--light:#a78bfa;--deep:#4c1d95;--bg:#07050f;--text:#fff;--muted:#a1a1aa;--error:#f87171}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;font-family:Poppins,system-ui,sans-serif;color:var(--text);background:var(--bg);overflow-x:hidden}
+.welcome{position:relative;min-height:100vh;display:grid;place-items:center;padding:24px;overflow:hidden;
+  background:radial-gradient(ellipse at 20% 10%,#3b1c7a 0,transparent 45%),radial-gradient(ellipse at 85% 90%,#4c1d95 0,transparent 40%),linear-gradient(160deg,#1a0b3d,#07050f 70%)}
+/* floating glow orbs */
+.orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;animation:drift 14s ease-in-out infinite alternate}
+.orb.o1{width:340px;height:340px;background:var(--primary);top:-80px;right:-60px}
+.orb.o2{width:260px;height:260px;background:#c026d3;bottom:-60px;left:-40px;animation-delay:-5s;opacity:.35}
+.orb.o3{width:180px;height:180px;background:#38bdf8;top:45%;left:60%;animation-delay:-9s;opacity:.2}
+@keyframes drift{to{transform:translate(40px,-30px) scale(1.15)}}
+/* concentric rings */
+.rings{position:absolute;left:50%;top:50%;width:900px;height:900px;transform:translate(-50%,-50%);border-radius:50%;
+  background:repeating-radial-gradient(circle,transparent 0 70px,rgba(167,139,250,.08) 71px 72px);animation:spin 80s linear infinite;-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 70%);mask-image:radial-gradient(circle,#000 30%,transparent 70%)}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+/* perspective floor grid */
+.floor{position:absolute;left:-25%;right:-25%;bottom:0;height:45%;transform:perspective(500px) rotateX(62deg);transform-origin:bottom;
+  background:linear-gradient(rgba(167,139,250,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(167,139,250,.22) 1px,transparent 1px);background-size:56px 56px;
+  -webkit-mask-image:linear-gradient(transparent,#000);mask-image:linear-gradient(transparent,#000)}
+/* floating ticket shapes (notched with radial gradients) */
+.ticket{position:absolute;width:150px;height:70px;border-radius:12px;opacity:.5;animation:float 9s ease-in-out infinite;
+  background:radial-gradient(circle at 0 50%,transparent 9px,var(--primary) 10px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 9px,var(--primary) 10px) right/51% 100% no-repeat}
+.ticket.t1{top:14%;left:8%;rotate:-14deg}
+.ticket.t2{top:62%;right:7%;rotate:12deg;animation-delay:-4s;width:120px;height:56px}
+.ticket.t3{top:20%;right:18%;rotate:8deg;animation-delay:-2s;opacity:.25;width:100px;height:48px}
+@keyframes float{50%{translate:0 -22px}}
+/* card */
+.card-welcome{position:relative;z-index:2;width:min(440px,100%);padding:40px 32px;text-align:center;border-radius:24px;
+  background:rgba(18,16,29,.72);border:1px solid rgba(167,139,250,.28);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.mark{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 18px;border-radius:50%;background:var(--primary);font-size:38px;box-shadow:0 0 0 10px rgba(124,58,237,.18)}
+.brand-name{font-size:13px;font-weight:700;letter-spacing:.2em;color:var(--light);margin-bottom:6px}
+h1{font-size:30px;line-height:38px;font-weight:700}
+.sub{color:var(--muted);font-size:13px;margin:10px 0 24px}
+label{display:block;text-align:left;font-size:12px;color:var(--muted);margin-bottom:6px}
+input{width:100%;padding:14px 16px;border-radius:12px;border:1px solid #343044;background:#0e0b18;color:#fff;font:500 14px Poppins,sans-serif}
+input:focus{outline:0;border-color:var(--light);box-shadow:0 0 0 3px rgba(167,139,250,.2)}
+input.invalid{border-color:var(--error)}
+.err{min-height:20px;margin:6px 0 10px;font-size:12px;color:var(--error);text-align:left}
+button{width:100%;padding:14px;border:0;border-radius:999px;background:var(--primary);color:#fff;font:600 14px Poppins,sans-serif;cursor:pointer;transition:background .2s,transform .1s}
+button:hover{background:#6d28d9}button:active{transform:scale(.98)}
+.skip{display:inline-block;margin-top:16px;font-size:12px;color:var(--muted);text-decoration:none}.skip:hover{color:#fff}
+:focus-visible{outline:2px solid var(--light);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (max-width:520px){.ticket,.rings{display:none}h1{font-size:26px;line-height:34px}.card-welcome{padding:32px 22px}}

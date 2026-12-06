@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Tickora | Discover events</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="nav"><a href="events.html" class="logo">TICKORA</a>
+        <ul>
+            <li><a class="active" href="events.html">Discover</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="Pages/attendee-dashboard.html">My tickets</a></li>
+            <li><a href="Pages/organizer-dashboard.html">For organisers</a></li>
+        </ul><span class="avatar" data-user-initials>MO</span>
+    </header>
+    <main class="container">
+        <section class="hero-search">
+            <p style="font-size:11px;letter-spacing:.05em;color:#ddd">Hi <span data-user-name>there</span>, discover
+                something worth remembering</p>
+            <h1>Find your next great moment.</h1>
+            <p>Live music, food, culture, and experiences near you.</p>
+            <form id="searchForm" class="searchbar"><input id="q" placeholder="Search events, artists, or places"
+                    aria-label="Search events"><button class="btn btn-primary">Search</button></form>
+        </section>
+        <h3 id="categories" style="margin-top:28px">What are you in the mood for?</h3>
+        <div class="chips"><button class="chip active" data-mood="all">All events</button><button class="chip"
+                data-mood="music">Music</button><button class="chip" data-mood="food">Food &amp; drink</button><button
+                class="chip" data-mood="wellness">Wellness</button><button class="chip"
+                data-mood="community">Community</button><button class="chip" data-mood="learning">Learning</button>
+        </div>
+        <div class="sec-head">
+            <h3>Featured this week</h3><a class="accent muted" href="#featured">View all</a>
+        </div>
+        <div id="featured" class="grid feature">
+            <article class="card feat-card">
+                <div class="thumb">+</div>
+                <div><span class="badge b-feat">Featured</span>
+                    <h2 style="margin:8px 0 4px">Purple Night Live</h2>
+                    <p class="muted">Live music · Fri, 24 May<br>Landmark Beach, Lagos</p>
+                    <p style="margin:12px 0"><b>From ₦12,500</b></p><a class="btn btn-primary" href="checkout.html">Get
+                        tickets</a>
+                </div>
+            </article>
+            <aside class="card" style="border-color:var(--primary)">
+                <h3>Your weekend, sorted</h3>
+                <p class="muted" style="margin-bottom:12px">Hand-picked events around you</p>
+                <div class="grid mini">
+                    <div>
+                        <div class="thumb"></div><b style="font-size:12px">Sunset Sessions</b>
+                    </div>
+                    <div>
+                        <div class="thumb"></div><b style="font-size:12px">The Food Market</b>
+                    </div>
+                    <div>
+                        <div class="thumb"></div><b style="font-size:12px">Canvas &amp; Coffee</b>
+                    </div>
+                </div>
+            </aside>
+        </div>
+        <div class="sec-head">
+            <h3>Upcoming events</h3><a class="accent muted" href="#upcoming-events">Browse events</a>
+        </div>
+        <div id="upcoming-events" class="grid events">
+            <article class="card event" data-mood="music">
+                <div class="thumb"></div>
+                <h3>Open Mic After Dark</h3>
+                <p class="muted">Thu, 29 May · Island</p><b class="accent">From ₦5,000</b>
+            </article>
+            <article class="card event" data-mood="wellness">
+                <div class="thumb"></div>
+                <h3>Yoga Flow</h3>
+                <p class="muted">Sat, 31 May · Ikeja</p><b class="accent">From ₦7,000</b>
+            </article>
+            <article class="card event" data-mood="community">
+                <div class="thumb"></div>
+                <h3>Designers Hangout</h3>
+                <p class="muted">Tue, 3 Jun · Yaba</p><b class="accent">Free</b>
+            </article>
+            <aside class="card">
+                <h3>Stay in the loop</h3>
+                <p class="muted" style="margin-bottom:12px">Get the best events in your inbox.</p>
+                <form id="subForm" class="grid" style="gap:10px"><input class="input" type="email" required
+                        placeholder="Your email address" aria-label="Email"><button
+                        class="btn btn-primary">Subscribe</button></form>
+            </aside>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="user.js"></script>
+</body>
+
+</html>
