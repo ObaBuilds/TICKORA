@@ -13,4 +13,11 @@ const PRICE = 15000, FEE = 1500;
 $$('.pay').forEach(p => p.addEventListener('click', () => { $$('.pay').forEach(x => x.classList.remove('sel')); p.classList.add('sel'); $('#cardField').hidden = p.dataset.m !== 'card' }));
 const qty = $('#qty'); if (qty) { const calc = () => { const n = +qty.value, t = n * PRICE + FEE, f = v => '₦' + v.toLocaleString('en-NG'); $('#tPrice').textContent = f(n * PRICE); $$('.tTotal').forEach(x => x.textContent = f(t)); $$('.tQty').forEach(x => x.textContent = '× ' + n) }; qty.addEventListener('change', calc); calc() }
 const card = $('#card'); if (card) card.addEventListener('input', () => { card.value = card.value.replace(/\D/g, '').slice(0, 16).replace(/(.{4})/g, '$1 ').trim() });
-const done = $('#complete'); if (done) done.addEventListener('click', () => { const m = $('.pay.sel').dataset.m; if (m === 'card' && card.value.replace(/\s/g, '').length < 16) { card.focus(); return toast('Enter a valid 16-digit card number.') } toast('Booking confirmed. Your tickets are ready.') });
+const cvv = $('#cvv'); if (cvv) cvv.addEventListener('input', () => { cvv.value = cvv.value.replace(/\D/g, '').slice(0, 3) });
+const done = $('#complete'); if (done) done.addEventListener('click', () => {
+    const m = $('.pay.sel').dataset.m;
+    if (m === 'card' && card.value.replace(/\s/g, '').length < 16) { card.focus(); return toast('Enter a valid 16-digit card number.') }
+    if (m === 'card' && (!cvv || cvv.value.length !== 3)) { if (cvv) cvv.focus(); return toast('Enter a valid 3-digit CVV.') }
+    toast('Booking confirmed. Your tickets are ready.');
+    setTimeout(() => { window.location.href = 'attendee-dashboard.html' }, 1300);
+});

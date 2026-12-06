@@ -52,7 +52,11 @@
                                 transfer</span><span class="radio"></span></button>
                         <div id="cardField" style="margin-top:16px"><label class="muted" for="card">Card
                                 number</label><input id="card" class="input" inputmode="numeric"
-                                placeholder="0000 0000 0000 0000" style="margin-top:6px"></div>
+                                placeholder="0000 0000 0000 0000" style="margin-top:6px">
+                            <label class="muted" for="cvv" style="display:block;margin-top:12px">CVV</label>
+                            <input id="cvv" class="input" type="password" inputmode="numeric" maxlength="3"
+                                autocomplete="cc-csc" placeholder="123" style="margin-top:6px;width:120px">
+                        </div>
                         <button id="complete" class="btn btn-primary btn-block" style="margin-top:16px">Complete
                             booking</button>
                     </section>
@@ -61,8 +65,8 @@
                     <h3>Your booking</h3>
                     <p class="muted">Tickets sent to your email</p>
                     <div style="background:var(--bg);border-radius:12px;padding:14px;margin:12px 0">
-                        <p class="muted" style="font-size:11px">Ticket holder</p><b data-user-name>Obanijesu
-                            Olowogbebe</b>
+                        <p class="muted" style="font-size:11px">Ticket holder</p><b>Obanijesu
+                            Olowogaba</b>
                     </div>
                     <div class="row"><span class="muted">Tickets <span class="tQty"></span></span><span
                             id="tPrice"></span></div>
