@@ -13,7 +13,7 @@
 
       <!-- Brand and Visual Panel -->
       <section class="auth-visual">
-        <a class="brand" href="#">
+        <a class="brand" href="../events.html">
           <span class="brand-mark"></span>
           <span>TICKORA</span>
         </a>
@@ -44,17 +44,13 @@
           <!-- Login/Register Tabs -->
           <div class="auth-tabs">
             <a class="active" href="#login">Login</a>
-            <a href="#register">Register</a>
+            <span aria-disabled="true" title="Registration coming soon">Register</span>
           </div>
 
           <!-- Email Field -->
           <div class="form-group">
             <label for="email">Email or username</label>
-            <input
-              id="email"
-              type="email"
-              placeholder="you@example.com"
-            />
+            <input id="email" type="text" placeholder="you@example.com" required autocomplete="username" />
           </div>
 
           <!-- Password Field -->
@@ -62,11 +58,7 @@
             <label for="password">Password</label>
 
             <div class="password-field">
-              <input
-                id="password"
-                type="password"
-                placeholder="••••••••"
-              />
+              <input id="password" type="password" placeholder="••••••••" required autocomplete="current-password" />
               <button
                 type="button"
                 class="show-password"
@@ -89,7 +81,7 @@
               Remember me
             </label>
 
-            <a href="#">Forgot password?</a>
+            <span aria-disabled="true" title="Password recovery coming soon">Forgot password?</span>
           </div>
 
           <!-- Login Button -->
@@ -111,7 +103,7 @@
           <!-- Register Link -->
           <p class="register-text">
             Don't have an account?
-            <a href="#register">Create one</a>
+            <span aria-disabled="true" title="Registration coming soon">Create one</span>
           </p>
 
         </form>
@@ -134,5 +126,7 @@
         );
       });
     </script>
-  </body>
+  <script src="../user.js"></script>
+<script>document.querySelector(".auth-form").addEventListener("submit",e=>{e.preventDefault();location.href="attendee-dashboard.html"});</script>
+</body>
 </html>

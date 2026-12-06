@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to TICKORA</title>
+  <link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+  <!-- Welcome page: the first page every visitor sees -->
+  <main class="welcome">
+    <!-- CSS-only background layers -->
+    <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+    <div class="rings"></div>
+    <div class="ticket t1"></div><div class="ticket t2"></div><div class="ticket t3"></div>
+    <div class="floor"></div>
+
+    <section class="card-welcome">
+      <div class="mark">+</div>
+      <p class="brand-name">TICKORA</p>
+      <h1 id="heading">Welcome! What should we call you?</h1>
+      <p class="sub">Enter your name and we'll personalise your experience.</p>
+      <form id="nameForm" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" type="text" maxlength="40" autocomplete="given-name" placeholder="e.g. Monisola" autofocus>
+        <p class="err" id="err" role="alert"></p>
+        <button type="submit">Continue</button>
+      </form>
+      <a class="skip" href="hero.html">Skip for now</a>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById("nameForm");
+    const input = document.getElementById("name");
+    const err = document.getElementById("err");
+
+    // If this visitor has been here before, greet them and prefill their name
+    try {
+      const saved = localStorage.getItem("tickora_name");
+      if (saved) {
+        input.value = saved;
+        document.getElementById("heading").textContent = "Welcome back! Is this still you?";
+      }
+    } catch (e) {}
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = input.value.trim().replace(/\s+/g, " ");
+      if (name.length < 2) {
+        input.classList.add("invalid");
+        err.textContent = "Please enter your name (at least 2 characters).";
+        input.focus();
+        return;
+      }
+      try { localStorage.setItem("tickora_name", name); } catch (e) {}
+      window.location.href = "hero.html";
+    });
+
+    input.addEventListener("input", () => { input.classList.remove("invalid"); err.textContent = ""; });
+  </script>
+</body>
+</html>

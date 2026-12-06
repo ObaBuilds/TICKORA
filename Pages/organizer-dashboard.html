@@ -15,11 +15,8 @@
         <p class="sidebar-label">Organizer</p>
         <nav class="side-nav" aria-label="Organizer navigation">
           <a class="active" href="organizer-dashboard.html"><span class="nav-icon">⌂</span><span>Overview</span></a>
-          <a href="#events"><span class="nav-icon">◈</span><span>My events</span></a>
-          <a href="#create"><span class="nav-icon">＋</span><span>Create event</span></a>
-          <a href="#bookings"><span class="nav-icon">▣</span><span>Bookings</span></a>
           <a href="#analytics"><span class="nav-icon">⌁</span><span>Analytics</span></a>
-          <a href="#settings"><span class="nav-icon">⚙</span><span>Settings</span></a>
+          <a href="#bookings"><span class="nav-icon">▣</span><span>Bookings</span></a>
           <a href="authentication.html"><span class="nav-icon">↪</span><span>Logout</span></a>
         </nav>
       </aside>
@@ -29,7 +26,7 @@
         <!-- Dashboard Header -->
         <header class="topbar">
           <div><p class="eyebrow">Organizer space</p><h1 class="title">Organizer Dashboard</h1><p class="subtitle">Track your event performance.</p></div>
-          <div class="topbar-actions"><a class="btn btn-small" href="#create">+ Create event</a><span class="avatar">MO</span></div>
+          <div class="topbar-actions"><span class="btn btn-small" aria-disabled="true" title="Event creation will be available after backend integration">+ Create event</span><span class="avatar" data-user-initials>MO</span></div>
         </header>
 
         <!-- Organizer Stats -->
@@ -62,5 +59,6 @@
         </div>
       </section>
     </main>
-  </body>
+  <script src="../user.js"></script>
+</body>
 </html>

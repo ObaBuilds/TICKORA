@@ -15,11 +15,8 @@
         <p class="sidebar-label">Attendee</p>
         <nav class="side-nav" aria-label="Attendee navigation">
           <a class="active" href="attendee-dashboard.html"><span class="nav-icon">⌂</span><span>Dashboard</span></a>
-          <a href="#tickets"><span class="nav-icon">▣</span><span>My tickets</span></a>
+          <a href="#bookings"><span class="nav-icon">▣</span><span>My tickets</span></a>
           <a href="#bookings"><span class="nav-icon">□</span><span>Bookings</span></a>
-          <a href="#refunds"><span class="nav-icon">↩</span><span>Refunds</span></a>
-          <a href="#wishlist"><span class="nav-icon">♡</span><span>Wishlist</span></a>
-          <a href="#settings"><span class="nav-icon">⚙</span><span>Settings</span></a>
           <a href="authentication.html"><span class="nav-icon">↪</span><span>Logout</span></a>
         </nav>
       </aside>
@@ -31,9 +28,9 @@
           <div>
             <p class="eyebrow">Attendee space</p>
             <h1 class="title">My Dashboard</h1>
-            <p class="subtitle">Welcome back, Monisola 👋</p>
+            <p class="subtitle">Welcome back, <span data-user-name>Monisola</span> 👋</p>
           </div>
-          <div class="topbar-actions"><button class="icon-button" aria-label="Notifications">♧</button><span class="avatar">MO</span></div>
+          <div class="topbar-actions"><button class="icon-button" aria-label="Notifications">♧</button><span class="avatar" data-user-initials>MO</span></div>
         </header>
 
         <!-- Attendee Stats -->
@@ -52,7 +49,7 @@
               <span class="badge badge-success">Confirmed</span>
               <h2>Summer Music Festival</h2>
               <p class="muted">Dec 20, 2026 · Lagos</p>
-              <a class="btn btn-small" href="#ticket" style="margin-top:20px">View ticket →</a>
+              <a class="btn btn-small" href="#bookings" style="margin-top:20px">View ticket →</a>
             </div>
           </article>
 
@@ -67,5 +64,6 @@
         </div>
       </section>
     </main>
-  </body>
+  <script src="../user.js"></script>
+</body>
 </html>
