@@ -1,0 +1,14 @@
+{
+  "name": "tickora-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/http/server.js",
+    "dev": "node --watch src/http/server.js",
+    "test": "node --test"
+  }
+}

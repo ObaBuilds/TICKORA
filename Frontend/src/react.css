@@ -1,0 +1,133 @@
+/* React application layer for TICKORA. The original static pages remain as a reference. */
+.react-text-button,.react-nav-button,.react-link-button,.react-back-link,.react-brand{border:0;background:transparent;color:inherit;cursor:pointer;font:inherit}
+.react-nav-button{width:auto;padding:0;color:var(--muted)}.react-nav-button.active,.react-nav-button:hover{color:#fff}.react-link-button{width:auto;padding:0;margin-top:16px;color:var(--muted);font-size:12px}.react-back-link{margin-top:auto;padding:8px 0;text-align:left;color:var(--muted);font-size:13px}
+.react-welcome{min-height:100vh;display:grid;place-items:center;position:relative;overflow:hidden;padding:24px;color:#fff;background:radial-gradient(ellipse at 20% 10%,#3b1c7a,transparent 45%),radial-gradient(ellipse at 85% 90%,#4c1d95,transparent 40%),linear-gradient(160deg,#1a0b3d,#07050f 70%)}
+.react-orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5}.react-orb-one{width:340px;height:340px;background:#7c3aed;top:-80px;right:-60px}.react-orb-two{width:260px;height:260px;background:#c026d3;bottom:-60px;left:-40px}.react-rings{position:absolute;width:900px;height:900px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 70px,rgba(167,139,250,.08) 71px 72px)}.react-floor{position:absolute;left:-25%;right:-25%;bottom:0;height:45%;transform:perspective(500px) rotateX(62deg);background:linear-gradient(rgba(167,139,250,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(167,139,250,.22) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(transparent,#000)}
+.react-welcome-card{position:relative;z-index:1;width:min(440px,100%);padding:40px 32px;text-align:center;border:1px solid rgba(167,139,250,.28);border-radius:24px;background:rgba(18,16,29,.78);backdrop-filter:blur(14px);box-shadow:0 30px 80px rgba(0,0,0,.5)}.react-mark{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 18px;border-radius:50%;background:#7c3aed;font-size:38px;box-shadow:0 0 0 10px rgba(124,58,237,.18)}.react-brand-name{margin-bottom:6px;color:#a78bfa;font-size:13px;font-weight:700;letter-spacing:.2em}.react-sub{margin:10px 0 24px;color:#a1a1aa;font-size:13px}.react-welcome-card label{text-align:left}.react-welcome-card input{margin-bottom:4px}.react-error{min-height:20px;margin:6px 0 10px;color:#f87171;font-size:12px;text-align:left}
+.react-auth-page{min-height:100vh;display:grid;grid-template-columns:1fr .82fr;background:#090711;color:#f9fafb}.react-auth-visual{position:relative;min-height:100vh;padding:54px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:radial-gradient(circle at 50% 12%,rgba(155,109,255,.62),transparent 28%),linear-gradient(145deg,#3a1b7a,#17102e 58%,#090711)}.react-brand{display:inline-flex;align-items:center;gap:10px;width:auto;padding:0;color:#fff;font-size:16px;font-weight:700}.react-brand-mark{width:28px;height:28px;display:inline-block;transform:rotate(-15deg);border-radius:8px;background:linear-gradient(135deg,#9b6dff,#7c3aed);box-shadow:0 10px 28px rgba(124,58,237,.4)}.react-auth-copy{position:relative;z-index:1;max-width:420px;margin-bottom:70px}.react-auth-copy h1{margin:0;font-size:clamp(42px,5vw,68px);line-height:1.04;letter-spacing:-.05em}.react-auth-copy p:last-child{color:#d8d3e4;font-size:14px;line-height:1.7}.react-eyebrow{margin:0 0 8px;color:#9b6dff;font-size:10px;font-weight:600;letter-spacing:.15em;text-transform:uppercase}.react-crowd{position:absolute;right:12%;bottom:-100px;width:300px;height:470px;border-radius:50% 50% 0 0;background:linear-gradient(135deg,#08070f,#24133f);box-shadow:-150px 60px 0 -46px #0b0913,150px 60px 0 -50px #0b0913}.react-auth-panel{min-height:100vh;padding:60px clamp(28px,7vw,100px);display:flex;align-items:center;background:#12101d}.react-auth-form{width:min(390px,100%);margin:auto}.react-form-header h2{margin:0;font-size:28px}.react-form-header p:last-child{margin:9px 0 0;color:#a1a1aa;font-size:12px}.react-auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:28px 0;padding:4px;border-radius:9px;background:#1d192b}.react-auth-tabs button{min-height:40px;padding:10px;border-radius:7px;background:transparent;color:#a1a1aa;font-size:12px}.react-auth-tabs button.active{color:#fff;background:#4c1d95}.react-auth-tabs button:disabled{cursor:default}.react-auth-form>label{display:block;margin:0 0 7px;color:#a1a1aa;font-size:11px}.react-auth-form>input,.react-password-field input{width:100%;min-height:44px;padding:11px 13px;border:1px solid #343044;border-radius:8px;background:#0e0b18;color:#fff}.react-auth-form>input{margin-bottom:18px}.react-password-field{position:relative;margin-bottom:18px}.react-password-field input{padding-right:44px}.react-password-field button{position:absolute;right:8px;top:50%;width:30px;padding:4px;transform:translateY(-50%);background:transparent;color:#a1a1aa}.react-form-options{display:flex;align-items:center;justify-content:space-between;margin:12px 0 22px;color:#a1a1aa;font-size:10px}.react-form-options label{display:flex;align-items:center;gap:5px;margin:0}.react-form-options input{width:auto}.react-form-options button,.react-register-text button{width:auto;padding:0;background:transparent;color:#9b6dff;font-size:inherit}.react-login-button{width:100%;min-height:44px;border-radius:8px;background:#7c3aed;color:#fff;font-weight:600}.react-divider{display:flex;align-items:center;gap:12px;margin:24px 0;color:#a1a1aa;font-size:10px}.react-divider::before,.react-divider::after{content:"";height:1px;flex:1;background:#343044}.react-social{display:grid;grid-template-columns:1fr 1fr;gap:10px}.react-social button{min-height:42px;border:1px solid #343044;border-radius:8px;background:#1d192b;color:#fff;font-size:11px}.react-register-text{margin-top:26px;color:#a1a1aa;font-size:11px;text-align:center}.react-success{margin-top:12px;color:#2dd4a7;font-size:12px}
+.react-checkout-header{display:flex;justify-content:space-between;align-items:center}.react-toast{position:fixed;bottom:28px;left:50%;z-index:5;width:auto;max-width:90vw;padding:15px 24px;transform:translateX(-50%);border:1px solid var(--success);border-radius:12px;background:#0b2a22;color:#fff}
+.react-dashboard{min-height:100vh;display:grid;grid-template-columns:238px minmax(0,1fr);background:radial-gradient(circle at 78% -10%,rgba(124,58,237,.16),transparent 35%),#090711;color:#f9fafb}.react-sidebar{min-height:100vh;padding:28px 18px;border-right:1px solid #343044;background:#12101d}.react-sidebar-label{margin:42px 12px 12px;color:#6d687c;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}.react-sidebar nav{display:grid;gap:6px}.react-sidebar nav button{min-height:42px;width:100%;padding:0 12px;border-radius:8px;background:transparent;color:#a1a1aa;text-align:left;font-size:11px}.react-sidebar nav button:hover,.react-sidebar nav button.active{background:#4c1d95;color:#fff}.react-dashboard-content{min-width:0;padding:36px clamp(24px,4vw,60px) 52px}.react-dashboard-topbar{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;margin-bottom:28px}.react-dashboard-topbar h1{margin:0;font-size:34px;letter-spacing:-.04em}.react-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:22px}.react-stat{min-height:112px;padding:17px;border:1px solid #343044;border-radius:11px;background:#12101d}.react-stat span{color:#a1a1aa;font-size:10px}.react-stat strong{display:block;margin-top:12px;font-size:25px}.react-dashboard-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:18px}.react-dashboard-card{padding:22px;border:1px solid #343044;border-radius:12px;background:#12101d}.react-upcoming{display:grid;grid-template-columns:45% 55%;gap:20px;align-items:center;overflow:hidden}.react-cover{min-height:170px;border-radius:10px;background:radial-gradient(circle at 68% 28%,rgba(255,122,239,.88),transparent 12%),radial-gradient(circle at 32% 20%,rgba(78,179,255,.82),transparent 18%),linear-gradient(145deg,#191150 12%,#6126b4 45%,#171022 88%)}.react-upcoming h2{margin:12px 0 5px;font-size:21px}.react-list-row{display:flex;align-items:center;gap:11px;min-height:55px;padding:8px 0;border-bottom:1px solid rgba(52,48,68,.7)}.react-list-row>div{min-width:0;flex:1;display:grid;gap:2px}.react-list-row small{color:#a1a1aa;font-size:9px}.react-bars{height:210px;display:flex;align-items:end;gap:12px;margin-top:30px;padding:0 12px;border-bottom:1px solid #343044}.react-bars i{flex:1;border-radius:7px 7px 0 0;background:linear-gradient(180deg,#9b6dff,#4c1d95)}.react-chart-labels{display:flex;justify-content:space-between;padding-top:10px;color:#a1a1aa;font-size:9px;word-spacing:26px}.react-revenue{display:block;margin:8px 0 13px;font-size:28px}.react-staff-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(270px,.8fr);gap:18px}.react-scanner{text-align:center}.react-qr{width:min(300px,100%);aspect-ratio:1;margin:6px auto 22px;padding:22px;display:grid;grid-template-columns:repeat(7,1fr);gap:4px;border:2px solid #9b6dff;border-radius:16px;background:#f5f2f8;box-shadow:0 0 0 8px rgba(124,58,237,.12)}.react-qr i{background:#111}.react-qr i.white{background:#fff}.react-scan-status{max-width:430px;margin:auto;padding:12px 16px;border-radius:9px;background:#2dd4a7;color:#071b16;font-size:11px;font-weight:600}.react-stat-line{display:flex;justify-content:space-between;margin-top:12px;color:#a1a1aa;font-size:10px}.react-dashboard-card hr{border:0;border-top:1px solid #343044;margin:18px 0}
+@media (max-width:900px){.react-auth-page,.react-dashboard{grid-template-columns:1fr}.react-auth-visual{min-height:440px}.react-auth-panel{min-height:auto;padding:48px 24px}.react-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.react-dashboard-grid,.react-staff-grid{grid-template-columns:1fr}.react-sidebar{min-height:auto;border-right:0;border-bottom:1px solid #343044}.react-sidebar nav{display:flex;flex-wrap:wrap}.react-sidebar nav button{width:auto;flex:1 1 130px}.react-upcoming{grid-template-columns:1fr}.react-cover{min-height:170px}}
+@media (max-width:560px){.react-auth-visual{padding:28px;min-height:360px}.react-auth-copy{margin-bottom:0}.react-auth-copy h1{font-size:42px}.react-dashboard-content{padding:26px 16px 40px}.react-dashboard-topbar{flex-direction:column}.react-stats{gap:10px}.react-stat{min-height:98px;padding:13px}}
+
+/* Larger desktop dashboard and ticket view */
+.container{max-width:1280px}
+.react-dashboard-content{padding:48px clamp(32px,5vw,88px) 72px}
+.react-dashboard-topbar{margin-bottom:34px}
+.react-dashboard-topbar h1{font-size:40px}
+.react-stats{gap:18px;margin-bottom:28px}
+.react-stat{min-height:136px;padding:22px;border-radius:14px}
+.react-stat span{font-size:12px}
+.react-stat strong{margin-top:14px;font-size:31px}
+.react-dashboard-grid,.react-staff-grid{gap:24px}
+.react-dashboard-card{padding:28px;border-radius:14px}
+.react-cover{min-height:220px}
+.react-upcoming{gap:26px}
+.react-upcoming h2{font-size:25px}
+.react-list-row{min-height:68px;gap:14px;padding:10px 0}
+.react-list-row small{font-size:11px}
+.react-bars{height:260px}
+.react-revenue{font-size:32px}
+
+.ticket-page{min-height:100vh;display:grid;place-items:center;padding:48px 24px;background:radial-gradient(circle at 50% 0,rgba(124,58,237,.22),transparent 42%),#090711;color:#f9fafb}
+.ticket-card,.ticket-empty{width:min(760px,100%);padding:36px;border:1px solid #343044;border-radius:20px;background:#12101d;box-shadow:0 24px 80px rgba(0,0,0,.35)}
+.ticket-empty{text-align:center}
+.ticket-empty h1{margin:8px 0}
+.ticket-card-header{display:flex;align-items:flex-start;justify-content:space-between;gap:24px}
+.ticket-card-header h1{margin:8px 0 4px;font-size:32px}
+.ticket-divider{height:1px;margin:28px 0;border-top:1px dashed #514b68}
+.ticket-details{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ticket-details div{display:grid;gap:5px}
+.ticket-details .muted{font-size:11px}
+.ticket-qr{width:170px;height:170px;margin:34px auto 16px;padding:15px;display:grid;grid-template-columns:repeat(8,1fr);gap:3px;border-radius:12px;background:#fff}
+.ticket-qr i{background:#111}
+.ticket-qr i.light{background:#fff}
+.ticket-note{text-align:center;color:#a1a1aa;font-size:12px}
+.ticket-actions{display:flex;justify-content:center;gap:12px;margin-top:28px}
+.ticket-actions .btn{width:auto}
+.btn-secondary{border-color:#343044;background:#1d192b;color:#fff}
+@media print{.ticket-page{padding:0;background:#fff}.ticket-card{box-shadow:none;color:#111;background:#fff}.ticket-actions{display:none}.ticket-card .muted{color:#555}}
+@media (max-width:700px){.ticket-card{padding:24px}.ticket-card-header{display:block}.ticket-details{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.react-dashboard-content{padding:26px 16px 40px}.react-dashboard-topbar h1{font-size:32px}.react-stat{min-height:98px;padding:13px}.react-stat span{font-size:10px}.react-stat strong{font-size:25px}.react-dashboard-card{padding:22px}}
+
+/* Responsive events catalogue */
+.events{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.event{min-width:0;overflow:hidden}
+.event-thumb{min-height:170px!important;margin-bottom:16px!important;background:linear-gradient(145deg,#4c1d95,#7c3aed 52%,#171022)!important}
+.event-thumb-music{background:radial-gradient(circle at 75% 25%,#f0abfc,transparent 18%),linear-gradient(145deg,#25104f,#7c3aed 55%,#120a24)!important}
+.event-thumb-food{background:radial-gradient(circle at 28% 22%,#fbbf24,transparent 18%),linear-gradient(145deg,#7f1d1d,#ea580c 55%,#24100b)!important}
+.event-thumb-community{background:radial-gradient(circle at 70% 30%,#38bdf8,transparent 18%),linear-gradient(145deg,#082f49,#0e7490 55%,#07121e)!important}
+.event-thumb-wellness{background:radial-gradient(circle at 30% 25%,#86efac,transparent 18%),linear-gradient(145deg,#14532d,#0f766e 55%,#071b18)!important}
+.event-thumb-learning{background:radial-gradient(circle at 70% 25%,#fde68a,transparent 18%),linear-gradient(145deg,#422006,#a16207 55%,#1c1204)!important}
+.event-thumb-general{background:linear-gradient(145deg,#4c1d95,#7c3aed 55%,#171022)!important}
+.event .btn{min-width:84px}
+@media (max-width:1100px){.events{grid-template-columns:repeat(2,minmax(0,1fr))}.feature{grid-template-columns:1fr}.feat-card .thumb{width:180px;height:180px}}
+@media (max-width:700px){.events{grid-template-columns:1fr}.feat-card .thumb{width:100%;height:190px}.hero-search{padding:34px 24px}.hero-search h1{font-size:36px;line-height:1.12}.searchbar{max-width:100%}.mini{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.container{padding:18px 16px}.searchbar{flex-direction:column;align-items:stretch;background:transparent;padding:0}.searchbar input{min-height:48px;border-radius:12px}.searchbar .btn{min-height:48px}.mini{grid-template-columns:1fr}.event-thumb{min-height:150px!important}}
+
+/* Connected API states, role forms, and ticket helpers */
+.react-select{width:100%;min-height:44px;margin-bottom:18px;padding:11px 13px;border:1px solid #343044;border-radius:8px;background:#0e0b18;color:#fff;font:inherit}
+.react-inline-notice{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding:12px 14px;border:1px solid #343044;border-radius:9px;background:#1d192b;font-size:12px}
+.react-inline-actions{display:flex;gap:10px}
+.react-link-inline{width:auto;padding:0;border:0;background:transparent;color:#a78bfa;cursor:pointer;font:inherit;text-decoration:underline}
+.react-header-user{display:flex;align-items:center;gap:10px}
+.react-status-box{padding:18px 20px;border:1px solid #343044;border-radius:12px;background:#12101d;margin-bottom:20px}
+.react-status-error{border-color:#7f1d1d;background:#220e14;color:#fca5a5}
+.react-empty-card{text-align:left;padding:32px}
+.react-mini-tile{border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;padding:0;font:inherit;display:grid;gap:4px}
+.react-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.react-form-grid label{display:block;margin-bottom:6px}
+.react-scan-error{padding:12px 16px;border-radius:9px;background:#450a0a;border:1px solid #f87171;color:#fecaca;font-size:12px;font-weight:600}
+.react-cancellation-note{display:block;color:#fca5a5;font-size:12px;line-height:1.45}
+.react-ticket-list{display:grid;gap:4px}
+.react-date-time-picker{display:grid;grid-template-columns:minmax(150px,1.5fr) repeat(3,minmax(72px,1fr));gap:8px}
+@media (max-width:700px){.react-form-grid{grid-template-columns:1fr}}
+@media (max-width:520px){.react-date-time-picker{grid-template-columns:1fr 1fr}.react-date-time-picker input{grid-column:1/-1}}
+
+/* Large, readable first screen on desktop and tutor/projector displays */
+.react-auth-page{grid-template-columns:minmax(0,1.08fr) minmax(520px,.92fr)}
+.react-auth-visual{padding:clamp(40px,5vw,92px)}
+.react-auth-visual .react-brand{font-size:24px;gap:14px}
+.react-auth-visual .react-brand-mark{width:38px;height:38px;border-radius:11px}
+.react-auth-copy{max-width:660px;margin-bottom:clamp(70px,10vh,140px)}
+.react-auth-copy h1{font-size:clamp(58px,6.2vw,98px);line-height:1.02}
+.react-auth-copy p:last-child{max-width:560px;font-size:18px;line-height:1.75}
+.react-auth-copy .react-eyebrow{font-size:13px;margin-bottom:14px}
+.react-auth-panel{padding:clamp(48px,6vw,110px)}
+.react-auth-form{width:min(540px,100%)}
+.react-form-header h2{font-size:38px;line-height:1.15}
+.react-form-header p:last-child{font-size:16px;margin-top:12px}
+.react-auth-tabs{margin:36px 0;padding:5px;border-radius:12px}
+.react-auth-tabs button{min-height:54px;padding:14px;font-size:15px;border-radius:9px}
+.react-auth-form>label{margin-bottom:10px;font-size:14px}
+.react-auth-form>input,.react-password-field input{min-height:58px;padding:15px 16px;font-size:15px;border-radius:10px}
+.react-auth-form>input{margin-bottom:24px}
+.react-password-field{margin-bottom:24px}
+.react-password-field button{right:12px;width:36px;font-size:18px}
+.react-login-button{min-height:58px;font-size:16px;border-radius:10px}
+.react-register-text{margin-top:30px;font-size:14px}
+
+@media (max-width:1100px){
+  .react-auth-page{grid-template-columns:minmax(0,1fr) minmax(430px,.9fr)}
+  .react-auth-copy h1{font-size:clamp(52px,6vw,78px)}
+  .react-form-header h2{font-size:32px}
+}
+
+@media (max-width:900px){
+  .react-auth-page{grid-template-columns:1fr}
+  .react-auth-visual{min-height:520px;padding:42px 32px}
+  .react-auth-panel{min-height:auto;padding:56px 32px}
+  .react-auth-form{width:min(560px,100%)}
+}
+
+@media (max-width:560px){
+  .react-auth-visual{min-height:430px;padding:28px 22px}
+  .react-auth-visual .react-brand{font-size:18px}
+  .react-auth-visual .react-brand-mark{width:30px;height:30px}
+  .react-auth-copy{margin-bottom:20px}
+  .react-auth-copy h1{font-size:clamp(42px,12vw,58px)}
+  .react-auth-copy p:last-child{font-size:14px}
+  .react-auth-panel{padding:38px 22px 52px}
+  .react-form-header h2{font-size:28px}
+  .react-form-header p:last-child{font-size:13px}
+}

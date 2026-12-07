@@ -1,1 +1,5 @@
 .vscode/
+Frontend/node_modules/
+Frontend/dist/
+Backend/data/*.sqlite
+Backend/data/*.sqlite-*
